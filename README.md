@@ -295,7 +295,7 @@ streamlit 1.30.0 requires protobuf<5,>=3.20, but you have protobuf 6.33.0 which 
 ```
 
 ## Creator
-- Dheeraj Mudireddy, MS. Data Science, Texas A&M University (meetdheerajreddy@gmail.com)
+- [Dheeraj Mudireddy](https://github.com/reddheeraj), MS. Data Science, Texas A&M University (meetdheerajreddy@gmail.com)
 
 ## Changelog
 
