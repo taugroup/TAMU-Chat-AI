@@ -38,8 +38,8 @@ pip install tamu-chat
 Or install from source:
 
 ```bash
-git clone https://github.com/yourusername/tamu-chat.git
-cd tamu-chat
+git clone https://github.com/taugroup/TAMU-Chat-AI.git
+cd TAMU-Chat-AI
 pip install -e .
 ```
 
@@ -244,6 +244,7 @@ for model in models:
 - Python 3.11+
 - requests
 - python-dotenv
+
 ## Development
 
 To contribute to this project:
@@ -294,7 +295,7 @@ streamlit 1.30.0 requires protobuf<5,>=3.20, but you have protobuf 6.33.0 which 
 ```
 
 ## Creator
-- Dheeraj Mudireddy (meetdheerajreddy@gmail.com)
+- Dheeraj Mudireddy, MS. Data Science, Texas A&M University (meetdheerajreddy@gmail.com)
 
 ## Changelog
 
